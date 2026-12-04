@@ -1,0 +1,46 @@
+{
+  "id": "128ba462c590",
+  "title": "Matematicas",
+  "created_at": "2026-12-03T21:27:18",
+  "updated_at": "2026-12-03T21:34:46",
+  "messages": [
+    {
+      "role": "user",
+      "content": "hola",
+      "images": []
+    },
+    {
+      "role": "assistant",
+      "content": "¡Hola! Qué gusto saludarte. ¿Tienes alguna duda o consulta sobre los temas de ecuaciones diferenciales que estás revisando en el ramo? Estaré encantado de guiarte en tu estudio.",
+      "images": []
+    }
+  ],
+  "documents": [
+    {
+      "name": "apunte_EDO_2023+_6_.pdf",
+      "pages": 14,
+      "chunks": 25
+    },
+    {
+      "name": "GUIA+1+CLASIFICACIÓN.pdf",
+      "pages": 1,
+      "chunks": 2
+    },
+    {
+      "name": "GUIA+2+VAR+SEPARABLES.pdf",
+      "pages": 1,
+      "chunks": 1
+    },
+    {
+      "name": "GUIA+3_Homog_EDO.pdf",
+      "pages": 1,
+      "chunks": 1
+    },
+    {
+      "name": "GUIA+4+EXACTAS.pdf",
+      "pages": 1,
+      "chunks": 1
+    }
+  ],
+  "favorite": false
+}
